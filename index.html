@@ -1,0 +1,1020 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Riya Agrawal - Aspiring Data Analyst Portfolio">
+<title>Riya Agrawal | Data Analyst</title>
+
+<style>
+:root {
+  --bg: #17151F;
+  --panel: #211D2B;
+  --panel2: #2B2538;
+  --text: #F1F5F9;
+  --muted: #B5AEC2;
+  --teal: #14B8A6;
+  --lavender: #A78BFA;
+  --emerald: #34D399;
+  --line: rgba(255,255,255,.10);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(23,21,31,.95);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar {
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: var(--lavender);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 14px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--lavender);
+}
+
+.menu-btn {
+  display: none;
+  color: white;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 580px;
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: center;
+  gap: 55px;
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 30px;
+  color: var(--emerald);
+  background: rgba(52,211,153,.10);
+  border: 1px solid rgba(52,211,153,.25);
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(43px,6vw,75px);
+  line-height: 1.15;
+  margin: 25px 0 18px;
+  letter-spacing: -2px;
+}
+
+.gradient {
+  background: linear-gradient(100deg,var(--lavender),var(--teal));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 17px;
+  max-width: 650px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  font-weight: 650;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(100deg,var(--lavender),var(--teal));
+  color: #17151F;
+  border: none;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(167,139,250,.15);
+}
+
+/* PROFILE CARD */
+
+.profile-card {
+  background: linear-gradient(145deg,#30283e,var(--panel));
+  padding: 30px;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  box-shadow: 0 15px 40px rgba(0,0,0,.2);
+}
+
+.initials {
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+  background: linear-gradient(135deg,var(--lavender),var(--teal));
+  color: #17151F;
+  font-size: 32px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.profile-card h2 {
+  font-size: 23px;
+}
+
+.profile-card .subtitle {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.stat span:last-child {
+  color: var(--emerald);
+  font-weight: 700;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 80px 0;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.kicker {
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin: 8px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+  max-width: 700px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 25px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--lavender);
+  box-shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+.card h3 {
+  margin: 12px 0 8px;
+  font-size: 19px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card-icon {
+  font-size: 30px;
+}
+
+/* SKILLS */
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.skill-groups h3 {
+  margin-bottom: 15px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tag {
+  background: rgba(167,139,250,.12);
+  color: #D6C8FF;
+  border: 1px solid rgba(167,139,250,.2);
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* PROJECTS */
+
+.project {
+  display: flex;
+  flex-direction: column;
+  min-height: 310px;
+}
+
+.project-links {
+  margin-top: auto;
+  padding-top: 22px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.project-links a {
+  color: var(--emerald);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}
+
+/* EXPERIENCE */
+
+.timeline {
+  border-left: 2px solid var(--lavender);
+  padding-left: 25px;
+  margin-left: 8px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+.date {
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+/* EDUCATION */
+
+.education {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.score {
+  color: var(--emerald);
+  font-size: 22px;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+/* CONTACT */
+
+.contact-box {
+  background: linear-gradient(120deg,#30283e,var(--panel));
+  padding: 35px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.contact-box p {
+  color: var(--muted);
+}
+
+.contact-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 25px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    padding: 20px 5%;
+    background: var(--panel);
+    flex-direction: column;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .contact-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media(max-width:560px) {
+  section {
+    padding: 55px 0;
+  }
+
+  .grid,
+  .education,
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a class="logo" href="#home">Riya<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<div class="container hero" id="home">
+
+  <div>
+    <span class="badge">● Open to Internship & Full-Time Opportunities</span>
+
+    <h1>Hi, I'm Riya<br>
+      <span class="gradient">Agrawal.</span>
+    </h1>
+
+    <p>
+      Aspiring Data Analyst and MCA student with a Mathematics
+      background. I work with SQL, Python, Excel and Power BI
+      to clean, explore and visualize data and turn it into
+      meaningful insights.
+    </p>
+
+    <div class="buttons">
+      <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+
+      <a href="mailto:riyaagrawal2712@gmail.com" class="btn">
+        Contact Me
+      </a>
+
+      <a href="https://drive.google.com/drive/folders/1eXJX1w0uZ1qPObzR6gFxKEBqPuW5gvWj"
+         target="_blank" rel="noopener noreferrer" class="btn">
+        Download Resume ↓
+      </a>
+    </div>
+  </div>
+
+  <div class="profile-card">
+    <div class="initials">RA</div>
+    <h2>Riya Agrawal</h2>
+    <p class="subtitle">Aspiring Data Analyst · MCA</p>
+
+    <div class="stat">
+      <span>Current GPA</span>
+      <span>9.00</span>
+    </div>
+
+    <div class="stat">
+      <span>University</span>
+      <span>Aligarh Muslim University</span>
+    </div>
+
+    <div class="stat">
+      <span>Core Tools</span>
+      <span>SQL · Python</span>
+    </div>
+
+    <div class="stat">
+      <span>Location</span>
+      <span>India</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+  <div class="section-heading">
+    <span class="kicker">About Me</span>
+    <h2>Curious about data. Focused on impact.</h2>
+
+    <p>
+      I am an aspiring Data Analyst pursuing a Master of
+      Computer Applications at Aligarh Muslim University.
+      With an academic foundation in Mathematics, I enjoy
+      analytical problem-solving, exploring datasets and
+      building clear dashboards. I continuously strengthen
+      my technical skills through practical projects.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <h3>Data Analytics</h3>
+      <p>Data cleaning, exploratory data analysis,
+        visualization and dashboard development.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🧠</div>
+      <h3>Analytical Thinking</h3>
+      <p>Mathematics background supporting structured
+        reasoning and problem-solving.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🚀</div>
+      <h3>Continuous Learning</h3>
+      <p>Applying concepts through dashboards, databases
+        and hands-on development projects.</p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<div class="container">
+
+  <div class="section-heading">
+    <span class="kicker">Technical Toolkit</span>
+    <h2>Skills & Technologies</h2>
+    <p>Technologies and concepts I have worked with.</p>
+  </div>
+
+  <div class="skill-groups">
+
+    <div class="card">
+      <h3>Data Analytics & BI</h3>
+      <div class="tags">
+        <span class="tag">Data Cleaning</span>
+        <span class="tag">EDA</span>
+        <span class="tag">Data Visualization</span>
+        <span class="tag">Dashboard Development</span>
+        <span class="tag">DAX</span>
+        <span class="tag">Power Query</span>
+        <span class="tag">Data Modeling</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Programming</h3>
+      <div class="tags">
+        <span class="tag">SQL</span>
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">C</span>
+        <span class="tag">C++</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Tools & Databases</h3>
+      <div class="tags">
+        <span class="tag">Power BI</span>
+        <span class="tag">Microsoft Excel</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">Google Sheets</span>
+        <span class="tag">GitHub</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Web & Professional Skills</h3>
+      <div class="tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">Flask</span>
+        <span class="tag">Problem Solving</span>
+        <span class="tag">Communication</span>
+        <span class="tag">Team Collaboration</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<div class="container">
+
+  <div class="section-heading">
+    <span class="kicker">Selected Work</span>
+    <h2>My Projects</h2>
+    <p>Projects showcasing my skills in data analytics,
+      programming and application development.</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card project">
+      <div class="card-icon">🤝</div>
+      <h3>DaanSetu – Donation Tracking System</h3>
+
+      <p>
+        Developed a donation tracking web application
+        featuring campaign management, demo UPI payments,
+        donation tracking and fundraising progress monitoring.
+        Includes an admin dashboard for users, campaigns,
+        donations and reports.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/reeyaagrawal/Daansetu"
+           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://daansetu.onrender.com/"
+           target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+      </div>
+    </div>
+
+    <div class="card project">
+      <div class="card-icon">🛡️</div>
+      <h3>Cybersecurity Power BI Dashboard</h3>
+
+      <p>
+        An interactive Power BI dashboard project
+        focused on cybersecurity analysis, threat
+        monitoring and incident response insights.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Power BI</span>
+        <span class="tag">DAX</span>
+        <span class="tag">Data Visualization</span>
+        <span class="tag">Data Analysis</span>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/reeyaagrawal/Cybersecurity-PowerBI-Dashboard"
+           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="card project">
+      <div class="card-icon">🐍</div>
+      <h3>Python Journey</h3>
+
+      <p>
+        A collection of Python fundamentals and practice
+        programs documenting my learning journey.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Programming</span>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/reeyaagrawal/python_journey"
+           target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="card project">
+      <div class="card-icon">💻</div>
+      <h3>C++ Programming Practice</h3>
+
+      <p>
+        Programming practice and problem-solving
+        exercises using C++.
+      </p>
+
+      <div class="tags">
+        <span class="tag">C++</span>
+        <span class="tag">Problem Solving</span>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/reeyaagrawal/my-journey-to-cpp"
+           target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="card project">
+      <div class="card-icon">🎓</div>
+      <h3>Student Management System</h3>
+
+      <p>
+        A student management system developed
+        using C++ programming.
+      </p>
+
+      <div class="tags">
+        <span class="tag">C++</span>
+        <span class="tag">Management System</span>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/reeyaagrawal/student-management-system-cpp"
+           target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="card project">
+      <div class="card-icon">💰</div>
+      <h3>Java Expense Tracker</h3>
+
+      <p>
+        A console-based expense tracker to add expenses,
+        view expense records and calculate total expenses.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Java</span>
+        <span class="tag">OOP</span>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/reeyaagrawal/expenseTracker-"
+           target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+
+  </div>
+
+  <p style="margin-top:25px;color:var(--muted)">
+    Explore more projects on
+    <a href="https://github.com/reeyaagrawal"
+       target="_blank" rel="noopener"
+       style="color:var(--emerald)">my GitHub profile ↗</a>.
+  </p>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+<div class="container">
+
+  <div class="section-heading">
+    <span class="kicker">Experience</span>
+    <h2>Professional Experience</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+
+      <span class="date">August – September 2026</span>
+
+      <h3>AI Data Analytics Intern</h3>
+      <p style="color:var(--lavender)">
+        InAmigos Foundation
+      </p>
+
+      <p style="color:var(--muted);margin-top:10px">
+        • Performed data-driven research and prepared
+        analytical reports on social-impact topics.<br>
+        • Generated AI-assisted insights and recommendations
+        for organizational growth.<br>
+        • Analyzed and structured information from multiple
+        sources to support data-driven decision-making.
+      </p>
+
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+<div class="container">
+
+  <div class="section-heading">
+    <span class="kicker">Education</span>
+    <h2>Academic Background</h2>
+  </div>
+
+  <div class="education">
+
+    <div class="card">
+      <span class="date">July 2025 – Present</span>
+      <h3>Master of Computer Applications</h3>
+      <p>Aligarh Muslim University, Uttar Pradesh</p>
+      <div class="score">GPA: 9.00</div>
+      <p>Current</p>
+    </div>
+
+    <div class="card">
+      <span class="date">June 2022 – May 2025</span>
+      <h3>Bachelor of Science (Honours)</h3>
+      <p>Mathematics – Aligarh Muslim University</p>
+      <div class="score">CGPA: 8.00</div>
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+<div class="container">
+
+  <div class="section-heading">
+    <span class="kicker">Achievements</span>
+    <h2>Certifications & Highlights</h2>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-icon">🏅</div>
+      <h3>Power BI Certificate</h3>
+      <p>Certification in Power BI.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🗃️</div>
+      <h3>SQL Certificate</h3>
+      <p>Certification in SQL.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🌱</div>
+      <h3>InAmigos Internship Certificate</h3>
+      <p>Internship certificate from InAmigos Foundation.</p>
+    </div>
+
+  </div>
+
+  <p style="color:var(--muted);margin-top:25px">
+    Built multiple analytics dashboards using Power BI and Excel
+    and maintained a GitHub portfolio of projects and certifications.
+  </p>
+
+  <p style="margin-top:12px">
+    <a href="https://github.com/reeyaagrawal"
+       target="_blank" rel="noopener"
+       style="color:var(--emerald)">GitHub – Certificates & Projects ↗</a>
+  </p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container">
+
+  <div class="contact-box">
+
+    <div>
+      <span class="kicker">Get In Touch</span>
+      <h2 style="font-size:32px;margin:8px 0">
+        Let's Connect.
+      </h2>
+
+      <p>
+        I'm open to Data Analyst internships and
+        fresher opportunities. Feel free to contact me.
+      </p>
+
+      <p style="margin-top:12px">
+        📧 riyaagrawal2712@gmail.com<br>
+        📍 India
+      </p>
+    </div>
+
+    <div class="contact-links">
+
+      <a href="mailto:riyaagrawal2712@gmail.com"
+         class="btn btn-primary">Email Me ↗</a>
+
+      <a href="https://github.com/reeyaagrawal"
+         target="_blank" rel="noopener" class="btn">GitHub ↗</a>
+
+      <a href="https://www.linkedin.com/in/riya-agrawal-tech/"
+         target="_blank" rel="noopener" class="btn">LinkedIn ↗</a>
+
+      <a href="https://leetcode.com/u/riyaa_27/"
+         target="_blank" rel="noopener" class="btn">LeetCode ↗</a>
+
+    </div>
+
+  </div>
+
+  <p style="color:var(--muted);margin-top:20px;font-size:14px">
+    Languages: English, Hindi, Urdu |
+    Availability: Internship / Full-Time (Fresher)
+  </p>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Riya Agrawal. All rights reserved.</p>
+    <a href="#home" style="color:var(--lavender)">Back to Top ↑</a>
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
